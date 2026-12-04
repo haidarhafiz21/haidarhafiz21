@@ -99,7 +99,7 @@ Halo, saya **Haidar**. Saya merancang dan membangun aplikasi web dan mobile seca
 </p>
 
 <details>
-<summary>Semua proyek (24) — sebagian besar kode sumber disimpan privat</summary>
+<summary>Semua proyek (33) — sebagian besar kode sumber disimpan privat</summary>
 <br>
 
 | Proyek | Repo | Keterangan | Teknologi | Tahun |
@@ -116,6 +116,15 @@ Halo, saya **Haidar**. Saya merancang dan membangun aplikasi web dan mobile seca
 | **Cek Unfollow** | [cek-unfollow](https://github.com/haidarhafiz21/cek-unfollow) · [website](https://haidarhafiz21.github.io/cek-unfollow/) | Periksa akun yang tidak follow balik, akun mutual, dan yang berhenti mengikuti di Instagram, langsung dari browser tanpa password. | HTML, CSS, JavaScript | 2026 |
 | **Stand Ulasan (QR & NFC)** | scanbarcodecepat | Generator stand ulasan Google untuk UMKM: kartu QR, stiker NFC, dan halaman kelola stand. | HTML, JavaScript | 2026 |
 | **KCM · Lihat dari Kursi** | [kcm-pamekasan](https://github.com/haidarhafiz21/kcm-pamekasan) · [website](https://haidarhafiz21.github.io/kcm-pamekasan/) | Visualisasi kursi bioskop: pilih studio dan kursi, lalu lihat layar dari posisi duduk. | HTML, CSS, JavaScript | 2026 |
+| **Buku Kas Usaha** | carahitunguangusaha | Pembukuan & perencanaan keuangan UMKM (dipakai untuk usaha jual-beli iPhone bekas): stok per unit, laba per unit, gaji pemilik, dana darurat, alokasi laba, dan laporan keuangan. Bisa banyak akun; data terenkripsi dan tersimpan offline di perangkat. | React, TypeScript, Vite, Web Crypto, IndexedDB | 2026 |
+| **Gesture FX · Efek Kamera Gestur** | [trentiktok](https://github.com/haidarhafiz21/trentiktok) · [website](https://haidarhafiz21.github.io/trentiktok/) | Efek kamera ala TikTok dari gestur tangan: hati, berlian, kembang api, lampu club, hujan, salju, jejak cahaya. Berjalan langsung di browser, video tidak diunggah. | JavaScript, MediaPipe, Canvas | 2026 |
+| **Design Kamar · Kamar Midnight Cyan** | [designkamar](https://github.com/haidarhafiz21/designkamar) · [website](https://haidarhafiz21.github.io/designkamar/) | Konsep redesign kamar tidur dalam model 3D interaktif: perbandingan eksisting dan rencana, lembar gambar & denah berdimensi, mode jelajah, suasana lampu LED, dan daftar spesifikasi. | HTML, JavaScript, three.js | 2026 |
+| **Kamus Rumus Excel** | rumusexcel | Kamus 523 rumus Excel berbahasa Indonesia, diurutkan dari yang paling sering dipakai. | HTML, CSS, JavaScript | 2026 |
+| **Kliper · Pemotong Video Otomatis** | kliper | Mengubah video panjang (podcast, wawancara, live) menjadi klip pendek untuk TikTok, Reels, dan Shorts: mencari momen menarik, menambah hook pembuka dan teks per kata, lalu ekspor MP4. Bisa ambil dari link YouTube; video diproses di komputer sendiri. | Python, TypeScript, React, FFmpeg, Whisper | 2026 |
+| **Ucapan Wisuda** | ucapanwisuda | Halaman ucapan wisuda digital yang dipersonalisasi: galeri foto, ucapan, serta materi postingan dan story Instagram. Subdomain sendiri. | HTML, CSS, JavaScript | 2026 |
+| **musikkeren · Pemutar Musik Offline** | musikkeren | Pemutar musik di browser (PC & HP) tanpa iklan: impor MP3/MP4, unduh dari link YouTube untuk diputar offline, Dynamic Island, tampilan kaca yang bisa diatur, dan lirik. | JavaScript, IndexedDB, Service Worker, Node.js | 2026 |
+| **ābhinaya · Local Coffee Service** | abhinayacoffee | Website kedai kopi dan dapur rumahan di Pamekasan: kopi racikan barista, masakan rumahan, dan suasana kedai. | HTML, CSS, JavaScript, Cloudflare Pages | 2026 |
+| **reff.js · Lirik Bergaya Kode** | lirikthecue | Tampilan lirik lagu bergaya editor kode yang berjalan bersama video YouTube. | HTML, JavaScript, Node.js | 2026 |
 | **JatimTIMES** | JATIM-TIMES | Website portal berita, dikerjakan saat magang di Jatim Times Network. | React, Vite, Express.js, Bootstrap | 2025 |
 | **Pemesanan Ikan** | pemesanan_ikan, pemesanan1, frontendikan60-, backend60-, fullikan60- | Aplikasi pemesanan ikan dengan pembayaran Midtrans. | Flutter, Express.js, MySQL, Midtrans | 2025 |
 | **LuLuSin** (proyek tim) | [LuLuSin-FrontEnd](https://github.com/haidarhafiz21/LuLuSin-FrontEnd), [mobile-lulusin](https://github.com/haidarhafiz21/mobile-lulusin) | Platform tryout online (admin, guru, siswa) versi web dan mobile, dikerjakan bersama tim. | React, Tailwind CSS, Flutter | 2025 |
